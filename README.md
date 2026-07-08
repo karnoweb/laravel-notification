@@ -5,7 +5,11 @@ Multi-channel notification business layer for Laravel: configurable channels per
 ## Installation
 
 ```bash
-composer require karnoweb/laravel-notification
+# Laravel 13
+composer require karnoweb/laravel-notification:^13.0
+
+# Laravel 11–12
+composer require karnoweb/laravel-notification:^1.0
 ```
 
 ### Publish config (optional)

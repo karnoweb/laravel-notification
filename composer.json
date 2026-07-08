@@ -1,25 +1,18 @@
 {
     "name": "karnoweb/laravel-notification",
     "description": "Multi-channel notification business layer for Laravel",
-    "version": "1.0.0",
-    "keywords": ["laravel", "notification", "channels", "sms", "email", "database"],
-    "license": "MIT",
-    "type": "library",
-    "authors": [
-        {
-            "name": "Karnoweb",
-            "homepage": "https://github.com/karnoweb"
-        }
-    ],
+    "version": "13.0.0",
     "require": {
-        "php": "^8.2",
-        "illuminate/contracts": "^11.0|^12.0",
-        "illuminate/database": "^11.0|^12.0",
-        "illuminate/support": "^11.0|^12.0",
-        "illuminate/notifications": "^11.0|^12.0"
+        "php": "^8.3",
+        "illuminate/contracts": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/support": "^13.0",
+        "illuminate/notifications": "^13.0"
     },
     "require-dev": {
-        "laravel/pint": "^1.0"
+        "orchestra/testbench": "^11.0",
+        "laravel/pint": "^1.0",
+        "phpunit/phpunit": "^11.0|^12.0"
     },
     "autoload": {
         "psr-4": {
