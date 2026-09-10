@@ -1,7 +1,7 @@
 {
     "name": "karnoweb/laravel-notification",
     "description": "Multi-channel notification business layer for Laravel",
-    "version": "13.0.0",
+    "version": "13.0.1",
     "require": {
         "php": "^8.3",
         "illuminate/contracts": "^13.0",
@@ -30,6 +30,9 @@
                 "Karnoweb\\LaravelNotification\\LaravelNotificationServiceProvider"
             ]
         }
+    },
+    "scripts": {
+        "test": "phpunit"
     },
     "config": {
         "sort-packages": true,

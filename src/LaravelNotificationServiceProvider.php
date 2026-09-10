@@ -34,6 +34,10 @@ class LaravelNotificationServiceProvider extends ServiceProvider
             $this->publishes([
                 __DIR__ . '/../config/karnoweb-notification.php' => config_path('karnoweb-notification.php'),
             ], 'karnoweb-notification-config');
+
+            $this->publishes([
+                __DIR__ . '/../database/migrations' => database_path('migrations'),
+            ], 'karnoweb-notification-migrations');
         }
     }
 

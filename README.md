@@ -18,7 +18,15 @@ composer require karnoweb/laravel-notification:^1.0
 php artisan vendor:publish --tag=karnoweb-notification-config
 ```
 
-Migrations run automatically from the package; run `php artisan migrate` to create package tables (with prefix).
+### Publish migrations (optional)
+
+Migrations load from the package automatically (`loadMigrationsFrom`). To copy them into the host with the original `2024_01_01_*` filenames:
+
+```bash
+php artisan vendor:publish --tag=karnoweb-notification-migrations
+```
+
+Then run `php artisan migrate` to create package tables (with prefix).
 
 ## Configuration
 
